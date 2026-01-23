@@ -5,7 +5,7 @@
 
   const achievements = ref([
     {
-      header: 'Okt 2024 — Okt 2027',
+      header: 'Okt 2024 - Okt 2027',
       name: 'Memulai Pemrograman dengan Python',
       credential: '1RXY26K5MXVM',
       giver: 'Dicoding',
@@ -23,7 +23,7 @@
       target: '_blank',
     },
     {
-      header: 'Sep 2024 — Sep 2027',
+      header: 'Sep 2024 - Sep 2027',
       name: 'Belajar Dasar Data Science',
       credential: 'GRX54N7K3P0M',
       giver: 'Dicoding',
@@ -32,7 +32,7 @@
       target: '_blank',
     },
     {
-      header: 'Sep 2024 — Sep 2027',
+      header: 'Sep 2024 - Sep 2027',
       name: 'Belajar Dasar Structured Query Language (SQL)',
       credential: 'GRX54N7K3P0M',
       giver: 'Dicoding',
@@ -59,7 +59,7 @@
       target: '_self',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Konsep AUTH dan implementasi di Express',
       credential: '73ZTSRL',
       giver: 'Codepolitan',
@@ -68,7 +68,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Implementasi Relasi Database MongoDB di Express, Mongoose',
       credential: 'C6DXHNW',
       giver: 'Codepolitan',
@@ -77,7 +77,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar Relasi Data di MongoDB (Database Relationship)',
       credential: 'C6DXHNW',
       giver: 'Codepolitan',
@@ -86,7 +86,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar Menggunakan MongoDB di JavaScript',
       credential: 'C6DXHNW',
       giver: 'Codepolitan',
@@ -95,7 +95,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar MongoDB',
       credential: 'C6DXHNW',
       giver: 'Codepolitan',
@@ -104,7 +104,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar GIT Untuk Progammer Pemula',
       credential: 'GL3453805332',
       giver: 'Gamelab Indonesia',
@@ -113,7 +113,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar RESTful dengan Express.js',
       credential: 'PNFDGTU',
       giver: 'Codepolitan',
@@ -122,7 +122,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar Dasar Express.js',
       credential: '84CTEYF',
       giver: 'Codepolitan',
@@ -131,7 +131,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar Dasar Node.js dan NPM',
       credential: 'H2QTNAW',
       giver: 'Codepolitan',
@@ -140,7 +140,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar VueJS 3',
       credential: '1WENAIV',
       giver: 'Codepolitan',
@@ -149,7 +149,7 @@
       target: '_blank',
     },
     {
-      header: 'Jun 2024 — Jun 2027',
+      header: 'Jun 2024 - Jun 2027',
       name: 'Belajar AJAX dan Web API',
       credential: 'PCZ3FB0',
       giver: 'Codepolitan',
@@ -158,7 +158,7 @@
       target: '_blank',
     },
     {
-      header: 'Mei 2024 — Mei 2027',
+      header: 'Mei 2024 - Mei 2027',
       name: 'Belajar JavaScript DOM',
       credential: 'ZWTUJWV',
       giver: 'Codepolitan',
@@ -167,7 +167,7 @@
       target: '_blank',
     },
     {
-      header: 'Mei 2024 — Mei 2027',
+      header: 'Mei 2024 - Mei 2027',
       name: 'Belajar JavaScript',
       credential: 'B9TTI3Z',
       giver: 'Codepolitan',
@@ -176,7 +176,7 @@
       target: '_blank',
     },
     {
-      header: 'April 2024 — April 2027',
+      header: 'April 2024 - April 2027',
       name: 'Belajar Bootstrap CSS Framework',
       credential: 'K7OU1VU',
       giver: 'Codepolitan',
@@ -185,7 +185,7 @@
       target: '_blank',
     },
     {
-      header: 'April 2024 — April 2027',
+      header: 'April 2024 - April 2027',
       name: 'Belajar Dasar CSS',
       credential: 'RFTABOX',
       giver: 'Codepolitan',
@@ -194,7 +194,7 @@
       target: '_blank',
     },
     {
-      header: 'April 2024 — April 2027',
+      header: 'April 2024 - April 2027',
       name: 'Belajar Dasar HTML',
       credential: 'KIE3AKG',
       giver: 'Codepolitan',
@@ -203,7 +203,7 @@
       target: '_blank',
     },
     {
-      header: 'March 2024 — March 2027',
+      header: 'March 2024 - March 2027',
       name: 'Developer Clouder',
       credential: 'ACCD0119700100008897',
       giver: 'Alibaba Cloud',
@@ -212,7 +212,7 @@
       target: '',
     },
     {
-      header: 'September 2023 — September 2025',
+      header: 'September 2023 - September 2025',
       name: 'Belajar Dasar Visualisasi Data',
       credential: 'JMZV12J5RXN9',
       giver: 'Dicoding',
@@ -221,7 +221,7 @@
       target: '_blank',
     },
     {
-      header: 'August 2023 — August 2025',
+      header: 'August 2023 - August 2025',
       name: 'Pengenalan Ke Logika Pemrograman (Progamming Logic 101)',
       credential: '0LZ0983QNZ65',
       giver: 'Dicoding',
@@ -230,7 +230,7 @@
       target: '_blank',
     },
     {
-      header: 'July 2023 — July 2025',
+      header: 'July 2023 - July 2025',
       name: 'Memulai Dasar Pemrograman Untuk Menjadi Pengembang Software',
       credential: 'MRZMQO0O3PYQ',
       giver: 'Dicoding',
@@ -242,7 +242,7 @@
 </script>
 
 <template>
-  <NuxtLayout :name="custom">
+  <NuxtLayout name="custom">
     <div class="mb-12" v-for="achievement in achievements" :key="achievement">
       <NuxtImg :src="`/images/achivments/${achievement.image}`" alt="achievement image" :custom="true" v-slot="{ src, isLoaded, imgAttrs }">
         <img v-if="isLoaded" v-bind="imgAttrs" :src="src" class="w-full rounded-md" loading="lazy" />

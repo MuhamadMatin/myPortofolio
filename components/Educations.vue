@@ -1,15 +1,15 @@
 <script setup>
   const educations = ref([
     {
-      since: 'Sep 2025 — Now',
+      since: 'Sep 2025 - Now',
       position: 'Undergraduate student at TUS',
       place: 'Telkom University Surabaya',
       vocational: 'Informatics',
       content: '',
-      // languages: ['vscode-icons:file-type-html', 'vscode-icons:file-type-css', 'logos:javascript', 'logos:php', 'logos:laravel', 'logos:java', 'logos:flutter'],
+      languages: ['Go.svg'],
     },
     {
-      since: 'Jun 2021 — Jun 2024',
+      since: 'Jun 2021 - Jun 2024',
       position: 'Graduate student at SMKTAG',
       place: 'SMK 17 Agustus 1945 Surabaya',
       vocational: 'Software Engineering',

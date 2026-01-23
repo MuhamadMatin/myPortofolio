@@ -1,7 +1,7 @@
 <script setup>
   const achievements = ref([
     {
-      header: 'Okt 2024 — Okt 2027',
+      header: 'Okt 2024 - Okt 2027',
       name: 'Memulai Pemrograman dengan Python',
       credential: '1RXY26K5MXVM',
       giver: 'Dicoding',
@@ -19,7 +19,7 @@
       target: '_blank',
     },
     {
-      header: 'Sep 2024 — Sep 2027',
+      header: 'Sep 2024 - Sep 2027',
       name: 'Belajar Dasar Data Science',
       credential: 'GRX54N7K3P0M',
       giver: 'Dicoding',
@@ -28,7 +28,7 @@
       target: '_blank',
     },
     {
-      header: 'Sep 2024 — Sep 2027',
+      header: 'Sep 2024 - Sep 2027',
       name: 'Belajar Dasar Structured Query Language (SQL)',
       credential: 'GRX54N7K3P0M',
       giver: 'Dicoding',
