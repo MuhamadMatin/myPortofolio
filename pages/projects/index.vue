@@ -7,12 +7,12 @@
     {
       name: 'Diservisin',
       desk: 'A collaborative project between me and several friends aims to make digitalization of mobile phone counter inventory function as a replacement for manual service input recording into an inventory recording website, the website is designed to be used by 3 counters and will continue to grow to 17+ mobile phone counters.',
-      image: 'private.webp',
+      image: 'diservisin.webp',
       // svg: ['logos:nuxt-icon', 'logos:tailwindcss-icon'],
       svg: ['Laravel.svg', 'Jquery.svg', 'DBeaver.svg', 'MySQL.svg', 'TailwindCSS.svg', 'CPanel.svg'],
       url: '',
       code: '',
-      status: 'Ongoing',
+      status: 'Finished',
     },
     {
       name: 'Cal-Count',
