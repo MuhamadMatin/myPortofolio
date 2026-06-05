@@ -1,10 +1,13 @@
-# Nuxt 3 Minimal Starter
+## 🚀 Instalasi
 
-Look at the [Nuxt 3 documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+### 1. Clone repository
 
-## Setup
+```bash
+git clone https://github.com/username/portfolio.git
+cd portfolio
+```
 
-Make sure to install the dependencies:
+### 2. Install dependensi
 
 ```bash
 # npm
@@ -20,9 +23,7 @@ yarn install
 bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+### 3. Jalankan development server
 
 ```bash
 # npm
@@ -38,9 +39,13 @@ yarn dev
 bun run dev
 ```
 
-## Production
+Akses `http://localhost:3000`
 
-Build the application for production:
+---
+
+## 📦 Build & Deploy
+
+### Build untuk production:
 
 ```bash
 # npm
@@ -56,7 +61,7 @@ yarn build
 bun run build
 ```
 
-Locally preview production build:
+### Preview build secara lokal:
 
 ```bash
 # npm
@@ -72,4 +77,20 @@ yarn preview
 bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Lihat [dokumentasi deployment Nuxt](https://nuxt.com/docs/getting-started/deployment) untuk informasi lebih lanjut.
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer      | Teknologi                                                               |
+| ---------- | ----------------------------------------------------------------------- |
+| Framework  | [Nuxt 3](https://nuxt.com)                                              |
+| UI Library | [Vue 3](https://vuejs.org)                                              |
+| Routing    | [Vue Router](https://router.vuejs.org)                                  |
+| Styling    | [Tailwind CSS](https://tailwindcss.com)                                 |
+| Icon       | [Nuxt Icon](https://github.com/nuxt-modules/icon)                       |
+| Image      | [@nuxt/image](https://image.nuxt.com)                                   |
+| SEO        | [@nuxtjs/seo](https://nuxtseo.com)                                      |
+| Sitemap    | [@nuxtjs/sitemap](https://nuxtseo.com/sitemap/getting-started/installation) |
+| Devtools   | [@nuxt/devtools](https://devtools.nuxt.com)                             |
