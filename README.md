@@ -1,3 +1,6 @@
+<p align="center"><a href="https://nuxt.com" target="_blank"><img src="./public/images/logo-nuxt.webp" width="400" alt="Nuxt Logo"></a></p>
+
+
 ## 🚀 Instalasi
 
 ### 1. Clone repository
