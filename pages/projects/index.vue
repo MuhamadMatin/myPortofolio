@@ -3,6 +3,40 @@
     layout: 'custom',
   });
 
+  useSeoMeta({
+    title: 'Projects \u2014 Muhamad Matin | Full-Stack Web Developer',
+    description: "Browse Muhamad Matin's web development projects, including SaaS platforms, Laravel apps, Nuxt.js applications, and interactive front-end tools.",
+    keywords: 'Muhamad Matin projects, matin portfolio projects, Matin Laravel developer, Matin Nuxt.js projects, web development projects Indonesia, Muhammad Matin projects',
+    ogTitle: 'Projects \u2014 Muhamad Matin | Full-Stack Web Developer',
+    ogDescription: "Browse Muhamad Matin's web development projects including SaaS platforms, Laravel apps, and Nuxt.js applications.",
+    ogType: 'website',
+    ogUrl: 'https://www.muhamadmatin.my.id/projects',
+    ogImage: 'https://www.muhamadmatin.my.id/images/meta/thumbnail2.webp',
+    twitterCard: 'summary_large_image',
+    twitterTitle: 'Projects \u2014 Muhamad Matin | Full-Stack Web Developer',
+    twitterDescription: "Browse Muhamad Matin's web development projects.",
+    twitterImage: 'https://www.muhamadmatin.my.id/images/meta/thumbnail2.webp',
+  });
+
+  useHead({
+    link: [{ rel: 'canonical', href: 'https://www.muhamadmatin.my.id/projects' }],
+    script: [{
+      type: 'application/ld+json',
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: 'Projects \u2014 Muhamad Matin',
+        description: "Muhamad Matin's web development project portfolio.",
+        url: 'https://www.muhamadmatin.my.id/projects',
+        author: {
+          '@type': 'Person',
+          name: 'Muhamad Matin',
+          url: 'https://www.muhamadmatin.my.id',
+        },
+      }),
+    }],
+  });
+
   const projects = ref([
     {
       name: 'NuxtSaAS',
