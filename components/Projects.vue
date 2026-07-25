@@ -1,8 +1,18 @@
 <script setup>
   const projects = ref([
     {
+      name: 'NuxtSaAS',
+      desk: 'A production-ready SaaS boilerplate built with Nuxt 4, designed to accelerate the launch of AI-powered products. It ships with Google Gemini-powered AI tools, Cloudinary image processing, Polar payment & subscription management, Better Auth (OAuth + email), and an edge-ready Turso (LibSQL) database via Prisma all wired with a freemium usage-limit system out of the box.',
+      image: 'nuxt-saas.webp',
+      // svg: ['logos:nuxt-icon', 'logos:tailwindcss-icon'],
+      svg: ['Nuxt.svg', 'Prisma.svg', 'Better-Auth.svg', 'Polar.svg', 'SQLite.svg', 'Turso.svg', 'TailwindCSS.svg'],
+      url: 'https://nuxtsaas.netlify.app',
+      code: 'https://github.com/MuhamadMatin/nuxtSaas',
+      status: 'Finished',
+    },
+    {
       name: 'Diservisin',
-      desk: 'A collaborative project between me and several friends aims to make digitalization of mobile phone counter inventory function as a replacement for manual service input recording into an inventory recording website, the website is designed to be used by 3 counters and will continue to grow to 17+ mobile phone counters.',
+      desk: 'A collaborative inventory management system built to digitize service-record workflows for mobile phone repair counters. It replaces manual paper-based logging with a structured web platform, currently serving 3 counters with a roadmap to scale across 17+ branches.',
       image: 'diservisin.webp',
       // svg: ['logos:nuxt-icon', 'logos:tailwindcss-icon'],
       svg: ['Laravel.svg', 'Jquery.svg', 'DBeaver.svg', 'MySQL.svg', 'TailwindCSS.svg', 'CPanel.svg'],
@@ -12,7 +22,7 @@
     },
     {
       name: 'Cal-Count',
-      desk: "Website for visualizing calculus presentations. Solution transforms our team's calculus presentations into a responsive digital world, anytime and anywhere, and helps other students understand and explore variables or functions with real-time visualization in calculus courses.",
+      desk: 'An interactive calculus visualization tool that transforms static presentation slides into a live, responsive web experience. Students can explore variables and functions through real-time graphs making complex calculus concepts more accessible and engaging for coursework.',
       image: 'calculus.webp',
       // svg: ['logos:nuxt-icon', 'logos:tailwindcss-icon'],
       svg: ['html.svg', 'javascript.svg', 'TailwindCSS.svg'],
@@ -22,7 +32,7 @@
     },
     {
       name: 'Recipe Science',
-      desk: 'I built Recipe Science, a book website, inspired by the lack of interest in reading around me. I built this website as a solution for those of you who want to enjoy books again, as well as an effort to revive interest in reading books and this project is open to anyone, I am happy to accept your input to continue developing this website and reach more readers out there.',
+      desk: 'A Laravel-based digital book platform built to rekindle reading habits. It features a curated book catalog powered by Livewire for seamless interactions, a MySQL database, and a clean TailwindCSS interface designed to lower the barrier to reading and grow an engaged reader community.',
       image: 'science.webp',
       // svg: ['logos:nuxt-icon', 'logos:tailwindcss-icon'],
       svg: ['Laravel.svg', 'Livewire.svg', 'DBeaver.svg', 'MySQL.svg', 'TailwindCSS.svg'],
@@ -32,22 +42,12 @@
     },
     {
       name: 'Online Exam Laravel 11',
-      desk: 'I built a Laravel 11 online exam which comes from Build With Angga or BWA. However, I am currently facing a challenge as I need additional funds to host and fully deploy this Laravel project.',
+      desk: 'A full-featured online examination platform built with Laravel 11 as part of the Build With Angga (BWA) curriculum. It supports question management, timed assessments, and result tracking backed by a MySQL database and styled with TailwindCSS.',
       image: 'exam.webp',
       // svg: ['logos:nuxt-icon', 'logos:tailwindcss-icon'],
       svg: ['Laravel.svg', 'DBeaver.svg', 'MySQL.svg', 'TailwindCSS.svg'],
       url: '',
       code: 'https://github.com/MuhamadMatin/BWAexamLaravel',
-      status: 'Finished',
-    },
-    {
-      name: 'Online Courses Laravel 11',
-      desk: 'I built a Laravel 11 online course which comes from Build With Angga or BWA. However, I am currently facing a challenge as I need additional funds to host and fully deploy this Laravel project.',
-      image: 'course.webp',
-      // svg: ['logos:nuxt-icon', 'logos:tailwindcss-icon'],
-      svg: ['Laravel.svg', 'DBeaver.svg', 'MySQL.svg', 'TailwindCSS.svg'],
-      url: '',
-      code: 'https://github.com/MuhamadMatin/BWAcourseLaravel',
       status: 'Finished',
     },
   ]);
