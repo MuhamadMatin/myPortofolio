@@ -5,7 +5,7 @@
       position: 'Undergraduate student at TUS',
       place: 'Telkom University Surabaya',
       vocational: 'Informatics',
-      content: '',
+      content: "Currently pursuing a Bachelor's degree in Informatics at Telkom University Surabaya, deepening my understanding of computer science fundamentals, software engineering principles, and modern development practices. Actively applying prior industry experience to academic projects while exploring new areas including algorithms, system design, and backend development with Go.",
       languages: ['Go.svg'],
     },
     {
@@ -14,7 +14,7 @@
       place: 'SMK 17 Agustus 1945 Surabaya',
       vocational: 'Software Engineering',
       content:
-        'Gaining knowledge of programming concepts, syntax, and logic in languages like PHP, Java, and JavaScript has provided a strong foundation for building my programming skills. Learning to apply best practices in these languages has equipped me to create efficient and maintainable applications and websites. Through a curriculum designed to foster my potential, interests, and career path, vocational school has offered me valuable hands-on experience and essential skills in application and website development. Additionally, seminars and competitions have enhanced my ability to use programming languages to solve real-world case studies.',
+        "Completed a three-year Software Engineering vocational program with a curriculum focused on building practical skills in application and web development. Gained hands-on experience with PHP, Java, JavaScript, Laravel, and Flutter, applying best practices to build efficient and maintainable projects. Participated in programming seminars and competitions that sharpened problem-solving skills through real-world case studies.",
       // languages: ['vscode-icons:file-type-html', 'vscode-icons:file-type-css', 'logos:javascript', 'logos:php', 'logos:laravel', 'logos:java', 'logos:flutter'],
       languages: ['HTML.svg', 'CSS.svg', 'JavaScript.svg', 'PHP.svg', 'Laravel.svg', 'Java.svg', 'Flutter.svg', 'MySQL.svg', 'Github.svg'],
     },
