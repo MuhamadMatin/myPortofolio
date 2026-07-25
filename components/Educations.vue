@@ -5,7 +5,7 @@
       position: 'Undergraduate student at TUS',
       place: 'Telkom University Surabaya',
       vocational: 'Informatics',
-      content: "Currently pursuing a Bachelor's degree in Informatics at Telkom University Surabaya, deepening my understanding of computer science fundamentals, software engineering principles, and modern development practices. Actively applying prior industry experience to academic projects while exploring new areas including algorithms, system design, and backend development with Go.",
+      description: "Currently pursuing a Bachelor's degree in Informatics at Telkom University Surabaya, deepening my understanding of computer science fundamentals, software engineering principles, and modern development practices. Actively applying prior industry experience to academic projects while exploring new areas including algorithms, system design, and backend development with Go.",
       languages: ['Go.svg'],
     },
     {
@@ -13,7 +13,7 @@
       position: 'Graduate student at SMKTAG',
       place: 'SMK 17 Agustus 1945 Surabaya',
       vocational: 'Software Engineering',
-      content:
+      description:
         "Completed a three-year Software Engineering vocational program with a curriculum focused on building practical skills in application and web development. Gained hands-on experience with PHP, Java, JavaScript, Laravel, and Flutter, applying best practices to build efficient and maintainable projects. Participated in programming seminars and competitions that sharpened problem-solving skills through real-world case studies.",
       // languages: ['vscode-icons:file-type-html', 'vscode-icons:file-type-css', 'logos:javascript', 'logos:php', 'logos:laravel', 'logos:java', 'logos:flutter'],
       languages: ['HTML.svg', 'CSS.svg', 'JavaScript.svg', 'PHP.svg', 'Laravel.svg', 'Java.svg', 'Flutter.svg', 'MySQL.svg', 'Github.svg'],
@@ -28,7 +28,7 @@
     <h3 class="text-white">{{ education.vocational }}</h3>
     <h4 class="text-sm text-white">{{ education.since }}</h4>
     <p class="my-3 lg:my-2.5">
-      {{ education.content }}
+      {{ education.description }}
     </p>
     <div class="flex flex-wrap gap-3 mt-2">
       <span class="flex flex-row items-center px-4 py-2 text-sm font-medium duration-100 bg-gray-900 rounded-full cursor-pointer gap-x-1 md:py-2 md:px-5 hover:text-white hover:bg-gray-800" v-for="icon in education.languages" :key="icon">

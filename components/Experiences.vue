@@ -4,7 +4,7 @@
       since: 'Jan 2026 - Now',
       position: 'Part-time Web Progammer',
       place: 'PT Digital Solusi Master',
-      content: '',
+      description: "Continuing contributions as a part-time web programmer at PT Digital Solusi Master, building and maintaining internal web systems with Laravel and jQuery. Responsible for feature development, bug fixes, and database management, ensuring stable and performant delivery of ongoing client projects.",
       // languages: ['vscode-icons:file-type-html', 'vscode-icons:file-type-css', 'logos:javascript', 'logos:php', 'logos:laravel', 'logos:java', 'logos:flutter'],
       languages: ['Laravel.svg', 'Jquery.svg', 'Bootstrap.svg', 'MySQL.svg', 'DBeaver.svg', 'Gitlab.svg'],
     },
@@ -12,7 +12,7 @@
       since: 'Nov 2024 - Apr 2025',
       position: 'Internship Web Developer',
       place: 'PT Digital Solusi Master',
-      content: 'Digital Solusi Master is an IT company. With a team of the best individuals in their fields who help IT decision makers, project managers, and product owners to improve the use of technology.',
+      description: "Developed and maintained web-based systems using Laravel, jQuery, and Bootstrap as part of a collaborative engineering team. Contributed to feature implementation, database design with MySQL, and code reviews via GitLab, gaining hands-on experience in professional software delivery workflows within an enterprise IT environment.",
       // languages: ['vscode-icons:file-type-html', 'vscode-icons:file-type-css', 'logos:javascript', 'logos:php', 'logos:laravel', 'logos:java', 'logos:flutter'],
       languages: ['Laravel.svg', 'Jquery.svg', 'Bootstrap.svg', 'MySQL.svg', 'DBeaver.svg', 'Gitlab.svg'],
     },
@@ -20,8 +20,8 @@
       since: 'Jul 2024 - Nov 2024',
       position: 'Full Stack Developer',
       place: 'Samagaha Creative Digital',
-      content:
-        'Developing websites that adhere to best coding practices and established documentation standards, I ensure that each project maintains quality and consistency. I conduct thorough testing to confirm that all functions run smoothly and meet user needs. I always prioritize UI/UX principles to create a more enjoyable and seamless user experience.',
+      description:
+        "Built and delivered full-stack web solutions using Laravel and TailwindCSS, adhering to established coding standards and documentation practices. Conducted end-to-end testing to verify functionality and performance, while applying UI/UX principles to produce clean, user-centered interfaces that met client requirements.",
       // languages: ['vscode-icons:file-type-html', 'vscode-icons:file-type-css', 'logos:javascript', 'logos:php', 'logos:laravel', 'logos:java', 'logos:flutter'],
       languages: ['Laravel.svg', 'TailwindCSS.svg', 'MySQL.svg', 'DBeaver.svg', 'Github.svg'],
     },
@@ -29,8 +29,8 @@
       since: 'Jan 2023 - Apr 2023',
       position: 'Internship Frond-End Developer',
       place: 'PT Redbuzz Mediatama',
-      content:
-        'Learning to leverage the powerful features of Nuxt has enabled me to handle DOM manipulation and event handling more easily, simplifying my web development process. By utilizing and implementing various Bootstrap features, I can create responsive websites that adapt seamlessly to any device. Additionally, I understand, study, and apply UI/UX principles in my projects to ensure an intuitive, user-friendly interface and an optimal user experience.',
+      description:
+        "Built responsive front-end interfaces using Vue.js, Nuxt.js, jQuery, and Bootstrap as part of a production development team. Handled DOM manipulation, event-driven interactions, and cross-device layout implementation. Applied UI/UX best practices to ensure consistent, intuitive, and visually coherent user experiences across delivered projects.",
       // languages: ['vscode-icons:file-type-html', 'vscode-icons:file-type-css', 'logos:javascript', 'logos:jquery', 'logos:bootstrap', 'logos:vue', 'logos:nuxt-icon'],
       languages: ['HTML.svg', 'CSS.svg', 'JavaScript.svg', 'Jquery.svg', 'Bootstrap.svg', 'Vue.svg', 'Nuxt.svg', 'Gitlab.svg'],
     },
@@ -52,7 +52,7 @@
     <h2 class="text-white">{{ experience.place }}</h2>
     <h3 class="text-sm text-white">{{ experience.since }}</h3>
     <p class="my-3 lg:my-2.5">
-      {{ experience.content }}
+      {{ experience.description }}
     </p>
     <div class="flex flex-wrap gap-3 mt-2">
       <span class="flex flex-row items-center px-4 py-2 text-sm font-medium duration-100 bg-gray-900 rounded-full cursor-pointer gap-x-1 md:py-2 md:px-5 hover:text-white hover:bg-gray-800" v-for="icon in experience.languages" :key="icon">
