@@ -4,16 +4,16 @@
   });
 
   useSeoMeta({
-    title: 'Achievements \u2014 Muhamad Matin | Certifications & Awards',
+    title: 'Achievements | Muhamad Matin | Certifications & Awards',
     description: "Explore Muhamad Matin's professional certifications and achievements from Dicoding, HackerRank, Codepolitan, BuildWithAngga, and more.",
     keywords: 'Muhamad Matin achievements, matin certifications, Matin Dicoding, Muhamad Matin HackerRank, Matin web developer certificates, Muhammad Matin portfolio',
-    ogTitle: 'Achievements \u2014 Muhamad Matin | Certifications & Awards',
+    ogTitle: 'Achievements | Muhamad Matin | Certifications & Awards',
     ogDescription: "Explore Muhamad Matin's professional certifications and achievements in web development.",
     ogType: 'website',
     ogUrl: 'https://www.muhamadmatin.my.id/achievements',
     ogImage: 'https://www.muhamadmatin.my.id/images/meta/thumbnail2.webp',
     twitterCard: 'summary_large_image',
-    twitterTitle: 'Achievements \u2014 Muhamad Matin | Certifications & Awards',
+    twitterTitle: 'Achievements | Muhamad Matin | Certifications & Awards',
     twitterDescription: "Explore Muhamad Matin's professional certifications and achievements.",
     twitterImage: 'https://www.muhamadmatin.my.id/images/meta/thumbnail2.webp',
   });
@@ -25,7 +25,7 @@
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'Achievements \u2014 Muhamad Matin',
+        name: 'Achievements | Muhamad Matin',
         description: "Muhamad Matin's certifications and professional achievements.",
         url: 'https://www.muhamadmatin.my.id/achievements',
         author: {

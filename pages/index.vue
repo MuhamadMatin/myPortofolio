@@ -1,15 +1,15 @@
 <script setup lang="ts">
   useSeoMeta({
-    title: 'Muhamad Matin \u2014 Full-Stack Web Developer Portfolio',
+    title: 'Muhamad Matin | Full-Stack Web Developer Portfolio',
     description: 'Muhamad Matin is a full-stack web developer specializing in Nuxt.js, Laravel, and Vue.js. Explore his portfolio of projects, achievements, and technical skills.',
     keywords: 'Muhamad Matin, matin, muhamad matin portfolio, Matin developer, Matin web developer, Muhammad Matin, portfolio matin, Nuxt.js developer, Laravel developer, Vue.js developer',
-    ogTitle: 'Muhamad Matin \u2014 Full-Stack Web Developer Portfolio',
+    ogTitle: 'Muhamad Matin | Full-Stack Web Developer Portfolio',
     ogDescription: 'Muhamad Matin is a full-stack web developer specializing in Nuxt.js, Laravel, and Vue.js. Explore his portfolio of projects, achievements, and technical skills.',
     ogType: 'website',
     ogUrl: 'https://www.muhamadmatin.my.id',
     ogImage: 'https://www.muhamadmatin.my.id/images/meta/thumbnail2.webp',
     twitterCard: 'summary_large_image',
-    twitterTitle: 'Muhamad Matin \u2014 Full-Stack Web Developer Portfolio',
+    twitterTitle: 'Muhamad Matin | Full-Stack Web Developer Portfolio',
     twitterDescription: 'Muhamad Matin is a full-stack web developer specializing in Nuxt.js, Laravel, and Vue.js.',
     twitterImage: 'https://www.muhamadmatin.my.id/images/meta/thumbnail2.webp',
   });
