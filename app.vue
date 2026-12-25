@@ -6,9 +6,6 @@
   <Head>
     <!-- ini merupakan cara menambahkan head pada Nuxt -->
     <Html lang="en" />
-    <!-- Google verification -->
-    <Title>Muhamad Matin | Full-Stack Web Developer Portfolio</Title>
-    <Meta name="google-site-verification" content="ncQbs7NO4o7Kqbi52iJFLJwFkgho9AW43lM5F4YH694" />
 
     <!-- Meta umum untuk SEO -->
     <Meta name="title" content="Muhamad Matin | Full-Stack Web Developer Portfolio" />
